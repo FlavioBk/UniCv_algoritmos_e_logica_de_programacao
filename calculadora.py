@@ -8,7 +8,7 @@ while (continuar.lower() == 's'):
     
     print(f'Programa calculadora em Python')
 
-    continuar = input("Deseja fazer um cálculo? [S/N]")
+    # continuar = input("Deseja fazer um cálculo? [S/N]")
     
     if (continuar.upper() != 'S'):
         break
